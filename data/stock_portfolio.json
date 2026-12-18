@@ -1,6 +1,6 @@
 {
  "account": "stock_paper",
- "cash": 10242.18,
+ "cash": 10317.36,
  "closed": [
   {
    "R": -1.03,
@@ -2751,6 +2751,35 @@
    "strategy": "orb15_v1",
    "sym": "MSFT",
    "target": 453.6
+  },
+  {
+   "R": 0.87,
+   "closed": "2026-12-18T17:43:18Z",
+   "entry": 265.97,
+   "entry_data": {
+    "as_of": "2026-12-18T14:57:48Z",
+    "delay": "near real-time (lag 2s)",
+    "signal_bar": "2026-12-18T14:50:00Z",
+    "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
+   },
+   "entry_reason": "ORB15 long: 5m close 266.12 > OR high 265.96 (OR 263.77-265.96, width 0.82%), above VWAP 264.99 and prior close 264.89; stop 263.77 = OR low (dist 2.35; ATR14 0.56) [stop_mode=or_far]",
+   "exit": 267.64,
+   "exit_data": {
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
+   },
+   "exit_reason": "stop (breakeven/trail)",
+   "opened": "2026-12-18T14:57:50Z",
+   "pnl": 171.91,
+   "qty0": 90,
+   "risk0": 198.29,
+   "side": "long",
+   "stop0": 263.77,
+   "stop_mode": "or_far",
+   "strategy": "orb15_v1",
+   "sym": "IWM",
+   "target": 270.38
   }
  ],
  "created": "2026-10-20T21:51:39Z",
@@ -2791,7 +2820,7 @@
    "tjr:SPY:short:smt"
   ],
   "losses": 0,
-  "realized": 232.72,
+  "realized": 307.9,
   "start_eq": 10009.46,
   "strat": {
    "liquidity_reversal": {
@@ -2818,45 +2847,9 @@
    "orb:SPY:long"
   ]
  },
- "equity": 10313.54,
+ "equity": 10289.11,
  "note": "Simulated only. No broker, no real money. Never reset (NO-RESET RULE).",
  "open": [
-  {
-   "atr": 0.5526580810546875,
-   "best": 268.25,
-   "entry": 265.973184,
-   "entry_data": {
-    "as_of": "2026-12-18T14:57:48Z",
-    "delay": "near real-time (lag 2s)",
-    "signal_bar": "2026-12-18T14:50:00Z",
-    "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
-   },
-   "flat_by": null,
-   "half": true,
-   "last": 267.75,
-   "last_data": {
-    "as_of": "2026-12-18T17:37:45Z",
-    "delay": "near real-time (lag 2s)",
-    "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
-   },
-   "opened": "2026-12-18T14:57:50Z",
-   "qty": 45,
-   "qty0": 90,
-   "realized": 96.73,
-   "reason": "ORB15 long: 5m close 266.12 > OR high 265.96 (OR 263.77-265.96, width 0.82%), above VWAP 264.99 and prior close 264.89; stop 263.77 = OR low (dist 2.35; ATR14 0.56) [stop_mode=or_far]",
-   "risk0": 198.29,
-   "risk_ps": 2.2031949863281284,
-   "seen": 1797615300,
-   "side": "long",
-   "stop": 267.6973419189453,
-   "stop0": 263.7699890136719,
-   "stop_mode": "or_far",
-   "strategy": "orb15_v1",
-   "sym": "IWM",
-   "target": 270.37957397265626,
-   "tp1": null,
-   "trail": true
-  },
   {
    "atr": 1.3780604771205358,
    "best": 338.6000061035156,
@@ -2868,9 +2861,9 @@
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
    },
    "flat_by": null,
-   "last": 337.65,
+   "last": 336.74,
    "last_data": {
-    "as_of": "2026-12-18T17:37:46Z",
+    "as_of": "2026-12-18T17:43:17Z",
     "delay": "near real-time (lag 1s)",
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
    },
@@ -2880,7 +2873,7 @@
    "reason": "ORB15 long: 5m close 333.27 > OR high 332.82 (OR 326.33-332.82, width 1.95%), above VWAP 330.33 and prior close 328.70; stop 326.33 = OR low (dist 6.94; ATR14 1.40) [stop_mode=or_far]",
    "risk0": 6.94,
    "risk_ps": 6.93665342773437,
-   "seen": 1797615300,
+   "seen": 1797615600,
    "side": "long",
    "stop": 326.3299865722656,
    "stop0": 326.3299865722656,
@@ -2902,10 +2895,10 @@
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
    },
    "flat_by": null,
-   "last": 727.27,
+   "last": 726.021,
    "last_data": {
-    "as_of": "2026-12-18T17:37:48Z",
-    "delay": "near real-time (lag 0s)",
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
     "source": "Yahoo Finance chart API v8 (query1.finance.yahoo.com), 5m bars (+pre/post for levels; 1m for SPY/QQQ TJR entries)"
    },
    "opened": "2026-12-18T17:03:06Z",
@@ -2914,7 +2907,7 @@
    "reason": "ORB15 long: 5m close 727.35 > OR high 718.13 (OR 714.69-718.13, width 0.47%), above VWAP 722.47 and prior close 719.09; stop 714.69 = OR low (dist 12.66; ATR14 0.80) [stop_mode=or_far]",
    "risk0": 201.68,
    "risk_ps": 13.445595558593709,
-   "seen": 1797615300,
+   "seen": 1797615600,
    "side": "long",
    "stop": 714.6900024414062,
    "stop0": 714.6900024414062,
@@ -3022,12 +3015,12 @@
    "wins": 0
   },
   "orb15_v1": {
-   "avg_R": 0.042,
-   "pnl": 560.36,
-   "profit_factor": 1.12,
-   "trades": 92,
-   "win_rate": 0.522,
-   "wins": 48
+   "avg_R": 0.051,
+   "pnl": 732.27,
+   "profit_factor": 1.16,
+   "trades": 93,
+   "win_rate": 0.527,
+   "wins": 49
   },
   "tjr_exact": {
    "avg_R": -1.1,
@@ -3040,79 +3033,79 @@
  },
  "status": {
   "blocks": [],
-  "checked_at": "2026-12-18T17:37:47Z",
+  "checked_at": "2026-12-18T17:43:18Z",
   "data": {
    "AAPL": {
-    "as_of": "2026-12-18T17:37:46Z",
+    "as_of": "2026-12-18T17:43:17Z",
     "delay": "near real-time (lag 1s)",
-    "price": 337.65,
+    "price": 336.74,
     "stale": false
    },
    "AMD": {
-    "as_of": "2026-12-18T17:37:43Z",
-    "delay": "near real-time (lag 4s)",
-    "price": 512.75,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 511.56,
     "stale": false
    },
    "AMZN": {
-    "as_of": "2026-12-18T17:37:47Z",
-    "delay": "near real-time (lag 0s)",
-    "price": 265.47,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 264.91,
     "stale": false
    },
    "GOOGL": {
-    "as_of": "2026-12-18T17:37:47Z",
-    "delay": "near real-time (lag 0s)",
-    "price": 282.89,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 282.15,
     "stale": false
    },
    "IWM": {
-    "as_of": "2026-12-18T17:37:45Z",
-    "delay": "near real-time (lag 2s)",
-    "price": 267.75,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 267.37,
     "stale": false
    },
    "META": {
-    "as_of": "2026-12-18T17:37:47Z",
-    "delay": "near real-time (lag 0s)",
-    "price": 714.37,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 712.95,
     "stale": false
    },
    "MSFT": {
-    "as_of": "2026-12-18T17:37:38Z",
-    "delay": "near real-time (lag 9s)",
-    "price": 449.21,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 448.54,
     "stale": false
    },
    "NVDA": {
-    "as_of": "2026-12-18T17:37:48Z",
+    "as_of": "2026-12-18T17:43:18Z",
     "delay": "near real-time (lag 0s)",
-    "price": 139.64,
+    "price": 139.36,
     "stale": false
    },
    "QQQ": {
-    "as_of": "2026-12-18T17:37:47Z",
+    "as_of": "2026-12-18T17:43:18Z",
     "delay": "near real-time (lag 0s)",
-    "price": 676.03,
+    "price": 674.8,
     "stale": false
    },
    "SPY": {
-    "as_of": "2026-12-18T17:37:48Z",
-    "delay": "near real-time (lag 0s)",
-    "price": 727.27,
+    "as_of": "2026-12-18T17:43:17Z",
+    "delay": "near real-time (lag 1s)",
+    "price": 726.02,
     "stale": false
    },
    "TSLA": {
-    "as_of": "2026-12-18T17:37:47Z",
-    "delay": "near real-time (lag 0s)",
-    "price": 391.75,
+    "as_of": "2026-12-18T17:43:10Z",
+    "delay": "near real-time (lag 8s)",
+    "price": 389.94,
     "stale": false
    }
   },
-  "day_pnl": 304.08,
+  "day_pnl": 279.65,
   "message": "Scanned 11 symbols with tjr_exact, liquidity_reversal, orb15_v1.",
   "notes": [],
-  "ny_time": "2026-12-18 12:37 EST",
+  "ny_time": "2026-12-18 12:43 EST",
   "risk_pct_now": 0.02,
   "signals": {
    "AAPL": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
@@ -3120,7 +3113,7 @@
    "AMZN": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
    "GOOGL": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
    "IWM": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
-   "META": "no breakout+trend (close 714.33, OR 706.70-714.96, VWAP 712.13, prior close 703.84)",
+   "META": "no breakout+trend (close 714.39, OR 706.70-714.96, VWAP 712.15, prior close 703.84)",
    "MSFT": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
    "NVDA": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
    "QQQ": "orb15_v1: skipped (orb15_v1 daily cap 4 reached)",
