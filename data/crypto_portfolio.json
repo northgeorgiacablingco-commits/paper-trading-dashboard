@@ -32,14 +32,14 @@
    "entry_fee": 3.0244680953200005,
    "cost_rate": 0.0005,
    "thesis": "[CORE perp SHORT 2.0x isolated, BIP-20DEC30-CDE Coinbase Derivatives] SHORT-BREAKDOWN: 1h close 45570.53 below EMA20 46355.68 and EMA50 46365.3, BTC regime risk-off. 8 contract(s) x 0.01 BTC = $3,649 notional, margin $1,824. Stop 1.5xATR 46407.51, liq 63856.38 (>= 3x stop distance, assumed MM 10%), funding +0.0080%/8h [Coinbase Derivatives]. Fees 0.02%+$0.15/contract/side + 0.03% slippage.",
-   "last_price": 45535.63,
+   "last_price": 45464.76,
    "qty0": 0.08,
    "risk_ps": 795.8089285714304,
    "hi": 45372.4,
    "maxR": 0.30070032065305796,
    "seen": 1797840000,
    "level": 45611.7,
-   "perp_px": 45540.0,
+   "perp_px": 45480.0,
    "us_feasible": "Coinbase Derivatives BIP-20DEC30-CDE"
   },
   {
@@ -71,14 +71,14 @@
    "entry_fee": 3.7555931325,
    "cost_rate": 0.0005,
    "thesis": "[CORE perp SHORT 2.0x isolated, XPP-20DEC30-CDE Coinbase Derivatives] SHORT-BREAKDOWN: 1h close 0.7659 below EMA20 0.7791419 and EMA50 0.78046519, BTC regime risk-off. 11 contract(s) x 500.0 XRP = $4,211 notional, margin $2,106. Stop 1.5xATR 0.77915952, liq 1.0337 (>= 3x stop distance, assumed MM 15%), funding +0.0024%/8h [Coinbase Derivatives]. Fees 0.02%+$0.15/contract/side + 0.03% slippage.",
-   "last_price": 0.7639,
+   "last_price": 0.7632,
    "qty0": 5500.0,
    "risk_ps": 0.01348928571428576,
    "hi": 0.7634,
-   "maxR": 0.1682987556261607,
+   "maxR": 0.1831253375695003,
    "seen": 1797840000,
    "level": 0.76567023,
-   "perp_px": 0.7649,
+   "perp_px": 0.7632,
    "us_feasible": "Coinbase Derivatives XPP-20DEC30-CDE"
   }
  ],
@@ -3759,10 +3759,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-11-04T07:16:54Z",
-   "equity": 9783.79
-  },
   {
    "t": "2026-11-04T07:22:16Z",
    "equity": 9783.79
@@ -15758,6 +15754,10 @@
   {
    "t": "2026-12-21T08:22:04Z",
    "equity": 9640.31
+  },
+  {
+   "t": "2026-12-21T08:27:19Z",
+   "equity": 9649.83
   }
  ],
  "day": {
@@ -15768,6 +15768,35 @@
   "realized": 0
  },
  "runs": [
+  {
+   "t": "2026-12-21T08:27:19Z",
+   "notes": [
+    "SCAN: 90 coins ranked (universe 96), 1 signal(s), 28.5s. Leaders: AIOZ +32.7%/7d +28.1%, CAKE +0.1%/7d +2.6%, BNB -1.5%/7d +0.0%, ENA -2.2%/7d +20.6%, AXS -2.9%/7d +0.8%, ARB -5.0%/7d +5.0%, STRK +1.5%/7d +31.8%, FLOKI -3.4%/7d +9.9%, WLD -6.1%/7d +14.9%, USELESS +6.3%/7d +59.4%",
+    "PROFILE: AGGRESSIVE_PAPER_PROFILE (Joey 2026-10-18 20:30Z, paper only, 1-week eval): risk 2%/1.5%/1%, open risk cap 8%, daily stop -$400, profit lock +$600, volume gate 35%, per-coin caps 60%/25%/12% (COIN_MAX 60%, raised 20:41Z)",
+    "DERIVS BTC: funding +0.0016%/h (+0.0128%/8h), OI 232,854 contracts [Coinbase Derivatives]",
+    "DERIVS ETH: funding +0.0010%/h (+0.0080%/8h), OI 200,614 contracts [Coinbase Derivatives]",
+    "DERIVS SOL: funding +0.0002%/h (+0.0016%/8h), OI 36,629 contracts [Coinbase Derivatives]",
+    "DERIVS XRP: funding +0.0011%/h (+0.0088%/8h), OI 29,359 contracts [Coinbase Derivatives]",
+    "REGIME: risk-off (BTC 1h close 45938.1 vs EMA50 46253.69, 24h range 4.38%)",
+    "Universe: 250 CoinGecko top coins -> 96 liquid Coinbase USD pairs (vol >= $2M, no stables/wrapped)",
+    "Market-volume baseline: 7-day median $49.9B from 84/84 readings (0 rejected as >3x median or invalid); now $35.2B, gate 35% = $17.5B",
+    "WLFI: excluded from meme sleeve, -52% one-day drop in last 30d (rug sign)",
+    "WATCH HYPE: uptrend, 2.32% below 24h high 68.31",
+    "WATCH UNI: uptrend, 3.2% below 24h high 4.6141",
+    "WATCH PROS: uptrend, 6.17% below 24h high 0.7128",
+    "WATCH GEOD: uptrend, 8.17% below 24h high 0.204",
+    "WATCH AIOZ: uptrend, 30.28% below 24h high 0.09557",
+    "DOGE: trend filter fails, no trigger (close 0.04847, EMA20 0.0487705, EMA50 0.04885308, 24h high 0.05112)",
+    "ETH: trend filter fails, no trigger (close 1522.81, EMA20 1527.12, EMA50 1528.25, 24h high 1582.1)",
+    "AVAX: trend filter fails, no trigger (close 5.939, EMA20 5.9688, EMA50 5.9984, 24h high 6.133)",
+    "ADA: trend filter fails, no trigger (close 0.12992, EMA20 0.13149518, EMA50 0.13161718, 24h high 0.13547)",
+    "LINK: uptrend, trigger (close 7.859, EMA20 7.8481, EMA50 7.8371, 24h high 8.075)",
+    "SOL: trend filter fails, no trigger (close 59.14, EMA20 59.3825, EMA50 59.2515, 24h high 61.53)",
+    "BTC: trend filter fails, no trigger (close 45938.1, EMA20 46121.27, EMA50 46253.69, 24h high 47383.04)",
+    "XRP: trend filter fails, no trigger (close 0.7697, EMA20 0.7748345, EMA50 0.77822019, 24h high 0.8011)",
+    "SLEEVES: core $6,847.35 (-152.65), alts $1,858.40 (-141.60), meme $944.08 (-55.92)"
+   ]
+  },
   {
    "t": "2026-12-21T08:22:04Z",
    "notes": [
@@ -17203,46 +17232,16 @@
     "XRP: trend filter fails, no trigger (close 0.7779, EMA20 0.78278194, EMA50 0.78194761, 24h high 0.8011)",
     "SLEEVES: core $6,828.33 (-171.67), alts $1,858.40 (-141.60), meme $944.08 (-55.92)"
    ]
-  },
-  {
-   "t": "2026-12-20T23:59:41Z",
-   "notes": [
-    "SCAN: 90 coins ranked (universe 95), 0 signal(s), 26.9s. Leaders: STRK +21.6%/7d +38.6%, CAKE -1.7%/7d +0.7%, ARB -0.3%/7d +9.2%, USELESS +13.2%/7d +61.9%, BNB -0.7%/7d -0.8%, FLOKI -3.3%/7d +11.0%, WLD -7.0%/7d +16.0%, VET +1.6%/7d +15.5%, VIRTUAL -5.8%/7d +15.2%, ENA -6.0%/7d +21.4%",
-    "PROFILE: AGGRESSIVE_PAPER_PROFILE (Joey 2026-10-18 20:30Z, paper only, 1-week eval): risk 2%/1.5%/1%, open risk cap 8%, daily stop -$400, profit lock +$600, volume gate 35%, per-coin caps 60%/25%/12% (COIN_MAX 60%, raised 20:41Z)",
-    "DERIVS BTC: funding +0.0011%/h (+0.0088%/8h), OI 232,854 contracts [Coinbase Derivatives]",
-    "DERIVS ETH: funding +0.0001%/h (+0.0008%/8h), OI 200,614 contracts [Coinbase Derivatives]",
-    "DERIVS SOL: funding +0.0000%/h (+0.0000%/8h), OI 36,629 contracts [Coinbase Derivatives]",
-    "DERIVS XRP: funding +0.0013%/h (+0.0104%/8h), OI 29,359 contracts [Coinbase Derivatives]",
-    "REGIME: risk-off (BTC 1h close 45946.54 vs EMA50 46431.1, 24h range 3.72%)",
-    "Universe: 250 CoinGecko top coins -> 95 liquid Coinbase USD pairs (vol >= $2M, no stables/wrapped)",
-    "Market-volume baseline: 7-day median $50.6B from 78/78 readings (0 rejected as >3x median or invalid); now $32.1B, gate 35% = $17.7B",
-    "WLFI: excluded from meme sleeve, -52% one-day drop in last 30d (rug sign)",
-    "No trade signals: no ranked coin had trend + fresh 24h-high breakout or EMA20 pullback bounce on the last closed 1h candle.",
-    "WATCH HYPE: uptrend, 1.07% below 24h high 67.94",
-    "WATCH QNT: uptrend, 2.76% below 24h high 126.36",
-    "WATCH STRK: uptrend, 3.95% below 24h high 0.05549",
-    "WATCH VVV: uptrend, 5.41% below 24h high 32.71",
-    "WATCH USELESS: uptrend, 7.06% below 24h high 0.13714",
-    "DOGE: trend filter fails, no trigger (close 0.04829, EMA20 0.04942308, EMA50 0.04908479, 24h high 0.05112)",
-    "ADA: trend filter fails, no trigger (close 0.13249, EMA20 0.13258957, EMA50 0.13198897, 24h high 0.13547)",
-    "AVAX: trend filter fails, no trigger (close 5.978, EMA20 6.0174, EMA50 6.0252, 24h high 6.155)",
-    "ETH: trend filter fails, no trigger (close 1540.36, EMA20 1543.98, EMA50 1533.99, 24h high 1582.1)",
-    "LINK: trend filter fails, no trigger (close 7.853, EMA20 7.8965, EMA50 7.8489, 24h high 8.075)",
-    "SOL: trend filter fails, no trigger (close 59.47, EMA20 59.7797, EMA50 59.3311, 24h high 61.53)",
-    "BTC: trend filter fails, no trigger (close 45946.54, EMA20 46546.47, EMA50 46431.1, 24h high 47383.04)",
-    "XRP: trend filter fails, no trigger (close 0.7781, EMA20 0.78280099, EMA50 0.78195546, 24h high 0.8011)",
-    "SLEEVES: core $6,828.33 (-171.67), alts $1,858.40 (-141.60), meme $944.08 (-55.92)"
-   ]
   }
  ],
- "equity": 9640.31,
- "updated": "2026-12-21T08:22:04Z",
+ "equity": 9649.83,
+ "updated": "2026-12-21T08:27:19Z",
  "sleeves": {
   "core": {
    "alloc": 7000.0,
    "cash": 2891.4889189921255,
-   "equity": 6837.83,
-   "pnl": -162.17,
+   "equity": 6847.35,
+   "pnl": -152.65,
    "open": 2,
    "closed": 72
   },
@@ -17264,109 +17263,109 @@
   }
  },
  "scan": {
-  "t": "2026-12-21T08:22:04Z",
-  "scanned": 89,
-  "universe": 95,
+  "t": "2026-12-21T08:27:19Z",
+  "scanned": 90,
+  "universe": 96,
   "leaders": [
    {
     "sym": "AIOZ",
     "sleeve": "meme",
     "name": "AIOZ Network",
-    "p24": 34.21,
+    "p24": 32.74,
     "p7": 28.13,
-    "surge": 86.4,
-    "score": 112.6,
+    "surge": 86.23,
+    "score": 111.11,
     "image": "https://coin-images.coingecko.com/coins/images/14631/large/aioz-logo-200.png?1696514309"
    },
    {
     "sym": "CAKE",
     "sleeve": "alts",
     "name": "PancakeSwap",
-    "p24": 0.13,
+    "p24": 0.06,
     "p7": 2.62,
-    "surge": 496.27,
-    "score": 91.0,
+    "surge": 500.84,
+    "score": 91.06,
     "image": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440"
    },
    {
     "sym": "BNB",
     "sleeve": "alts",
     "name": "BNB",
-    "p24": -1.43,
+    "p24": -1.47,
     "p7": 0.03,
-    "surge": 174.46,
-    "score": 73.05,
+    "surge": 175.32,
+    "score": 73.09,
     "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970"
    },
    {
     "sym": "ENA",
     "sleeve": "alts",
     "name": "Ethena",
-    "p24": -2.41,
+    "p24": -2.2,
     "p7": 20.57,
-    "surge": 76.4,
-    "score": 70.43,
+    "surge": 76.36,
+    "score": 70.63,
     "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436"
    },
    {
     "sym": "AXS",
     "sleeve": "meme",
     "name": "Axie Infinity",
-    "p24": -2.35,
+    "p24": -2.89,
     "p7": 0.81,
-    "surge": 149.44,
-    "score": 70.29,
+    "surge": 149.83,
+    "score": 69.78,
     "image": "https://coin-images.coingecko.com/coins/images/13029/large/axie_infinity_logo.png?1696512817"
    },
    {
     "sym": "ARB",
     "sleeve": "alts",
     "name": "Arbitrum",
-    "p24": -4.93,
+    "p24": -5.04,
     "p7": 4.98,
-    "surge": 146.27,
-    "score": 69.48,
+    "surge": 148.51,
+    "score": 69.59,
     "image": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242"
+   },
+   {
+    "sym": "STRK",
+    "sleeve": "alts",
+    "name": "Starknet",
+    "p24": 1.49,
+    "p7": 31.83,
+    "surge": 36.88,
+    "score": 69.45,
+    "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507"
    },
    {
     "sym": "FLOKI",
     "sleeve": "meme",
     "name": "FLOKI",
-    "p24": -3.24,
+    "p24": -3.43,
     "p7": 9.93,
-    "surge": 107.45,
-    "score": 69.2,
+    "surge": 108.75,
+    "score": 69.18,
     "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318"
    },
    {
     "sym": "WLD",
     "sleeve": "alts",
     "name": "Worldcoin",
-    "p24": -6.23,
+    "p24": -6.07,
     "p7": 14.9,
-    "surge": 108.18,
-    "score": 68.79,
+    "surge": 107.91,
+    "score": 68.92,
     "image": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg?1696529903"
    },
    {
-    "sym": "STRK",
-    "sleeve": "alts",
-    "name": "Starknet",
-    "p24": 0.5,
-    "p7": 31.83,
-    "surge": 36.85,
-    "score": 68.45,
-    "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507"
-   },
-   {
-    "sym": "VIRTUAL",
-    "sleeve": "alts",
-    "name": "Virtuals Protocol",
-    "p24": -6.49,
-    "p7": 11.63,
-    "surge": 118.23,
-    "score": 68.18,
-    "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054"
+    "sym": "USELESS",
+    "sleeve": "meme",
+    "name": "Useless Coin",
+    "p24": 6.28,
+    "p7": 59.42,
+    "surge": 9.37,
+    "score": 68.27,
+    "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747"
    }
   ],
   "signals": [
@@ -17376,8 +17375,8 @@
     "name": "Chainlink",
     "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
     "setup": "PULLBACK",
-    "score": 42.51,
-    "p24": -1.22,
+    "score": 42.46,
+    "p24": -1.24,
     "close": 7.859,
     "ema20": 7.8481,
     "ema50": 7.8371,
@@ -17393,8 +17392,8 @@
     "sleeve": "alts",
     "name": "Hyperliquid",
     "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-    "score": 41.18,
-    "p24": -0.26,
+    "score": 40.98,
+    "p24": -0.5,
     "dist": 2.32,
     "why": "uptrend, 2.32% below 24h high 68.31",
     "close": 66.76,
@@ -17409,8 +17408,8 @@
     "sleeve": "alts",
     "name": "Uniswap",
     "image": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
-    "score": 57.0,
-    "p24": -0.31,
+    "score": 57.01,
+    "p24": -0.36,
     "dist": 3.2,
     "why": "uptrend, 3.2% below 24h high 4.6141",
     "close": 4.471,
@@ -17425,8 +17424,8 @@
     "sleeve": "meme",
     "name": "Pharos",
     "image": "https://coin-images.coingecko.com/coins/images/102172947/large/pharos_400x400.jpg?1776780623",
-    "score": 62.89,
-    "p24": 9.34,
+    "score": 61.6,
+    "p24": 8.16,
     "dist": 6.17,
     "why": "uptrend, 6.17% below 24h high 0.7128",
     "close": 0.6714,
@@ -17439,12 +17438,30 @@
     "vol15x": 2.26
    },
    {
+    "sym": "GEOD",
+    "sleeve": "meme",
+    "name": "Geodnet",
+    "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424",
+    "score": 38.74,
+    "p24": 2.86,
+    "dist": 8.17,
+    "why": "uptrend, 8.17% below 24h high 0.204",
+    "close": 0.1886,
+    "ema20": 0.18626942,
+    "ema50": 0.18471514,
+    "hi24": 0.204,
+    "atr": 0.00275,
+    "volx": 0.05,
+    "hi4h": 0.1889,
+    "vol15x": 0.51
+   },
+   {
     "sym": "AIOZ",
     "sleeve": "meme",
     "name": "AIOZ Network",
     "image": "https://coin-images.coingecko.com/coins/images/14631/large/aioz-logo-200.png?1696514309",
-    "score": 112.6,
-    "p24": 34.21,
+    "score": 111.11,
+    "p24": 32.74,
     "dist": 30.28,
     "why": "uptrend, 30.28% below 24h high 0.09557",
     "close": 0.07336,
@@ -17554,42 +17571,50 @@
     "name": "Hyperliquid",
     "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
     "tag": "WATCH",
-    "price": 66.18,
-    "p24": -0.26
+    "price": 65.88,
+    "p24": -0.5
    },
    {
     "sym": "UNI",
     "name": "Uniswap",
     "image": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
     "tag": "WATCH",
-    "price": 4.45,
-    "p24": -0.31
+    "price": 4.44,
+    "p24": -0.36
    },
    {
     "sym": "PROS",
     "name": "Pharos",
     "image": "https://coin-images.coingecko.com/coins/images/102172947/large/pharos_400x400.jpg?1776780623",
     "tag": "WATCH",
-    "price": 0.6717,
-    "p24": 9.34
+    "price": 0.666194,
+    "p24": 8.16
+   },
+   {
+    "sym": "GEOD",
+    "name": "Geodnet",
+    "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424",
+    "tag": "WATCH",
+    "price": 0.188413,
+    "p24": 2.86
    },
    {
     "sym": "AIOZ",
     "name": "AIOZ Network",
     "image": "https://coin-images.coingecko.com/coins/images/14631/large/aioz-logo-200.png?1696514309",
     "tag": "WATCH",
-    "price": 0.074117,
-    "p24": 34.21
+    "price": 0.073505,
+    "p24": 32.74
    }
   ],
-  "secs": 26.9,
+  "secs": 28.5,
   "derivs": [
    {
     "coin": "BTC",
     "src": "Coinbase Derivatives",
     "proxy": false,
     "pid": "BIP-20DEC30-CDE",
-    "perp_px": 45540.0,
+    "perp_px": 45480.0,
     "fr_1h": 1.6e-05,
     "oi": 232854.0,
     "oi_unit": "contracts",
@@ -17600,7 +17625,7 @@
     "src": "Coinbase Derivatives",
     "proxy": false,
     "pid": "ETP-20DEC30-CDE",
-    "perp_px": 1505.5,
+    "perp_px": 1502.0,
     "fr_1h": 1e-05,
     "oi": 200614.0,
     "oi_unit": "contracts",
@@ -17611,7 +17636,7 @@
     "src": "Coinbase Derivatives",
     "proxy": false,
     "pid": "SLP-20DEC30-CDE",
-    "perp_px": 58.39,
+    "perp_px": 58.28,
     "fr_1h": 2e-06,
     "oi": 36629.0,
     "oi_unit": "contracts",
@@ -17622,7 +17647,7 @@
     "src": "Coinbase Derivatives",
     "proxy": false,
     "pid": "XPP-20DEC30-CDE",
-    "perp_px": 0.7649,
+    "perp_px": 0.7632,
     "fr_1h": 1.1e-05,
     "oi": 29359.0,
     "oi_unit": "contracts",
@@ -17630,10 +17655,10 @@
    }
   ],
   "exposure": {
-   "notional": 7844.3,
-   "cap": 14460.46,
-   "open_risk": 153.68,
-   "risk_cap": 771.22,
+   "notional": 7834.78,
+   "cap": 14474.74,
+   "open_risk": 163.2,
+   "risk_cap": 771.99,
    "shorts": 2,
    "max_shorts": 2,
    "perp_pause_until": null
@@ -18007,6 +18032,10 @@
   [
    1797837885,
    34802043727
+  ],
+  [
+   1797841639,
+   35187370616
   ]
  ],
  "weekend_short_skips": [
